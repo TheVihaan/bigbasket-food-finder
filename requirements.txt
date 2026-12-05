@@ -1,0 +1,5 @@
+streamlit==1.68.0
+chromadb==1.5.9
+sentence-transformers==6.3.0
+# On Streamlit Cloud (Linux) use the small CPU-only PyTorch instead of the large GPU build
+torch @ https://download.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux"

@@ -1,0 +1,121 @@
+﻿question,rule,rank,excel_row,product,brand,price,sub_category,fits,reason
+cooking oil for daily use,an edible cooking oil,1,26032,Tasty Pro Fitness Conscious Edible Oil,Saffola,194,Edible Oils & Ghee,yes,fits the rule: an edible cooking oil
+cooking oil for daily use,an edible cooking oil,2,27268,Active Pro Weight Watchers Edible Oil,Saffola,189.57,Edible Oils & Ghee,yes,fits the rule: an edible cooking oil
+cooking oil for daily use,an edible cooking oil,3,3948,Lite - Cooking Oil,Sundrop,219,Edible Oils & Ghee,yes,fits the rule: an edible cooking oil
+cooking oil for daily use,an edible cooking oil,4,1597,Tasty Pro Fitness Conscious Edible Oil,Saffola,926.1,Edible Oils & Ghee,yes,fits the rule: an edible cooking oil
+cooking oil for daily use,an edible cooking oil,5,6752,Health - For A Healthy Heart,Oleev,190.01,Edible Oils & Ghee,yes,fits the rule: an edible cooking oil
+cooking oil for daily use,an edible cooking oil,6,7855,Peanut Oil - Cold Pressed,Health 1st,125,Oils & Vinegar,yes,fits the rule: an edible cooking oil
+cooking oil for daily use,an edible cooking oil,7,7959,Active - Goodness Of Olive Oil,Oleev,1094.98,Edible Oils & Ghee,yes,fits the rule: an edible cooking oil
+cooking oil for daily use,an edible cooking oil,8,5232,Peanut Oil - Cold Pressed,Health 1st,280,Oils & Vinegar,yes,fits the rule: an edible cooking oil
+green tea under Rs 300,green tea below Rs 300,1,13515,Green Tea,Organic Tattva,152,Tea,yes,fits the rule: green tea below Rs 300
+green tea under Rs 300,green tea below Rs 300,2,19879,Organics Premium Green Tea Leaves - Loose,18 Herbs,60,Tea,yes,fits the rule: green tea below Rs 300
+green tea under Rs 300,green tea below Rs 300,3,6773,Organics Green Tea With Lemon,18 Herbs,280,Tea,yes,fits the rule: green tea below Rs 300
+green tea under Rs 300,green tea below Rs 300,4,10762,Green Tea - Natural,Good Morning,175,Tea,yes,fits the rule: green tea below Rs 300
+green tea under Rs 300,green tea below Rs 300,5,11195,Nilgiri Green Tea Bags - Taizen Cinnamon,Teamonk,297.5,Tea,yes,fits the rule: green tea below Rs 300
+green tea under Rs 300,green tea below Rs 300,6,6372,Green Tea - Tulsi & Pomegranate,ORGANIC INDIA,194,Tea,yes,fits the rule: green tea below Rs 300
+green tea under Rs 300,green tea below Rs 300,7,17682,Organics Green Tea With Tulsi,18 Herbs,280,Tea,yes,fits the rule: green tea below Rs 300
+green tea under Rs 300,green tea below Rs 300,8,17738,Green Tea - Mint,Good Morning,175,Tea,yes,fits the rule: green tea below Rs 300
+masala for chicken curry,a masala meant for chicken curry,1,7329,Masala - Chicken,Eastern,70,Masalas & Spices,yes,fits the rule: a masala meant for chicken curry
+masala for chicken curry,a masala meant for chicken curry,2,1228,Chicken Masala,Everest,38,Masalas & Spices,yes,fits the rule: a masala meant for chicken curry
+masala for chicken curry,a masala meant for chicken curry,3,21797,Chicken Masala,Nirapara,46.8,Masalas & Spices,yes,fits the rule: a masala meant for chicken curry
+masala for chicken curry,a masala meant for chicken curry,4,15059,Masala - Thandoori Chicken,Aachi,33.3,Masalas & Spices,no,tandoori masala; its 'for chicken curry' line looks copied from another listing
+masala for chicken curry,a masala meant for chicken curry,5,18522,Masala - Chicken Manchurian,Aachi,31.5,Masalas & Spices,no,Manchurian masala; its text is copied from the tandoori listing
+masala for chicken curry,a masala meant for chicken curry,6,6728,Chicken Masala With Natural Oils,Tata Sampann,57.75,Masalas & Spices,yes,fits the rule: a masala meant for chicken curry
+masala for chicken curry,a masala meant for chicken curry,7,7265,Chicken Masala,Catch,108.32,Masalas & Spices,yes,fits the rule: a masala meant for chicken curry
+masala for chicken curry,a masala meant for chicken curry,8,8026,Frozen Instant Indian Curry Mix - Bhuna Masala,Mom's InstaCook,120,Ready To Cook & Eat,no,"general curry paste, not a chicken curry masala"
+healthy breakfast with oats,an oat breakfast item,1,17795,Oats,bb Royal,108.3,Breakfast Cereals,yes,fits the rule: an oat breakfast item
+healthy breakfast with oats,an oat breakfast item,2,332,Rolled Oats - Gluten Free + Gluten Free - Steel Cut Oats (each 500 g),True Elements,352,Breakfast Cereals,yes,fits the rule: an oat breakfast item
+healthy breakfast with oats,an oat breakfast item,3,4355,Rolled Oats 1.2 kg + Whole Instant Oats - Gluten Free 900 g,True Elements,559,Cereals & Breakfast,yes,fits the rule: an oat breakfast item
+healthy breakfast with oats,an oat breakfast item,4,22146,Heart to Heart Oats,Kelloggs,195,Breakfast Cereals,yes,fits the rule: an oat breakfast item
+healthy breakfast with oats,an oat breakfast item,5,19288,Breakfast Mix - Oats Dosa,GoodDiet,119,Ready To Cook & Eat,yes,fits the rule: an oat breakfast item
+healthy breakfast with oats,an oat breakfast item,6,12570,Gluten-Free Rolled Oats - Premium,NUTRIWISH,350,Breakfast Cereals,yes,fits the rule: an oat breakfast item
+healthy breakfast with oats,an oat breakfast item,7,13719,Oats - Rolled 200 g + Oats - Steel Cut 200 g,By Nature,198,Cereals & Breakfast,yes,fits the rule: an oat breakfast item
+healthy breakfast with oats,an oat breakfast item,8,17421,Oats - Steel Cut,By Nature,99,Cereals & Breakfast,yes,fits the rule: an oat breakfast item
+fruit juice with no added sugar,juice whose text says no added sugar,1,10260,Beetroot Carrot Juice With No Added Sugar,Real Activ,216,Fruit Juices & Drinks,yes,fits the rule: juice whose text says no added sugar
+fruit juice with no added sugar,juice whose text says no added sugar,2,3009,"Juice - Multi Fruit, with No Added Sugar",Real Activ,108,Fruit Juices & Drinks,yes,fits the rule: juice whose text says no added sugar
+fruit juice with no added sugar,juice whose text says no added sugar,3,17801,Orange Carrot Juice With No Added Sugar,Real Activ,216,Fruit Juices & Drinks,yes,fits the rule: juice whose text says no added sugar
+fruit juice with no added sugar,juice whose text says no added sugar,4,22589,Apple - with No Added Sugar,Real Activ,209.52,Fruit Juices & Drinks,yes,fits the rule: juice whose text says no added sugar
+fruit juice with no added sugar,juice whose text says no added sugar,5,14846,"Juice - Orange, With No Added Sugar",Real Activ,209.52,Fruit Juices & Drinks,yes,fits the rule: juice whose text says no added sugar
+fruit juice with no added sugar,juice whose text says no added sugar,6,11782,"Juice - Apple with No Added Sugar, 1 l + Orange, 1 l",Real Activ,216,Fruit Juices & Drinks,yes,fits the rule: juice whose text says no added sugar
+fruit juice with no added sugar,juice whose text says no added sugar,7,8447,100% Mixed Fruit Juice,Tropicana,270,Fruit Juices & Drinks,yes,fits the rule: juice whose text says no added sugar
+fruit juice with no added sugar,juice whose text says no added sugar,8,22345,Cucumber Spinach Juice with No Added Sugar or Preservatives,Real Activ,108,Fruit Juices & Drinks,yes,vegetable juice whose name says no added sugar
+basmati rice,basmati rice,1,12293,Basmati Rice/Basmati Akki - Regular Choice,India Gate,380,Rice & Rice Products,yes,fits the rule: basmati rice
+basmati rice,basmati rice,2,5265,Natives Basmati Rice/Basmati Akki,Himalayan Natives,153,Rice & Rice Products,yes,fits the rule: basmati rice
+basmati rice,basmati rice,3,18712,Basmati Rice/Basmati Akki - White Sella,bb Royal,94,Rice & Rice Products,yes,fits the rule: basmati rice
+basmati rice,basmati rice,4,11709,Everyday Basmati Rice/Basmati Akki,Fortune,421,Rice & Rice Products,yes,fits the rule: basmati rice
+basmati rice,basmati rice,5,6629,Basmati Rice/Basmati Akki - Rozana,Fortune,71,Rice & Rice Products,yes,fits the rule: basmati rice
+basmati rice,basmati rice,6,5673,Basmati Rice/Basmati Akki - Authentic Brown,Kohinoor,166,Rice & Rice Products,yes,fits the rule: basmati rice
+basmati rice,basmati rice,7,10098,"Basmati Rice/Basmati Akki - Authentic, Super Value",Kohinoor,549,Rice & Rice Products,yes,fits the rule: basmati rice
+basmati rice,basmati rice,8,23266,Basmati Rice/Basmati Akki - Traditional,Daawat,1004,Rice & Rice Products,yes,fits the rule: basmati rice
+dark chocolate gift under 500,dark chocolate below Rs 500,1,9357,"Dlite The Dark Collection - Assorted Chocolate, Gift Pack",Sugar free,364.65,Chocolates & Candies,yes,"gift pack, name says Dark Collection (text itself only says chocolates); below Rs 500"
+dark chocolate gift under 500,dark chocolate below Rs 500,2,9153,Dark Choco Mousse Centre Filled Bar,Fabelle,332.5,Chocolates & Biscuits,yes,fits the rule: dark chocolate below Rs 500
+dark chocolate gift under 500,dark chocolate below Rs 500,3,5807,Sweet Dark 50% Dark Chocolate,Didier & Frank,254.15,Chocolates & Biscuits,yes,fits the rule: dark chocolate below Rs 500
+dark chocolate gift under 500,dark chocolate below Rs 500,4,7316,Sweet Dark 50% Dark Chocolate,Didier & Frank,159,Chocolates & Biscuits,yes,fits the rule: dark chocolate below Rs 500
+dark chocolate gift under 500,dark chocolate below Rs 500,5,24172,Orange - Pure Belgian Dark Chocolate,Lindberg,119,Chocolates & Biscuits,yes,fits the rule: dark chocolate below Rs 500
+dark chocolate gift under 500,dark chocolate below Rs 500,6,1829,Dark Chocolate Bar,Rage,299,Chocolates & Biscuits,yes,fits the rule: dark chocolate below Rs 500
+dark chocolate gift under 500,dark chocolate below Rs 500,7,10620,Dark Chocolate - with Cranberry,Heidi,290,Chocolates & Biscuits,yes,fits the rule: dark chocolate below Rs 500
+dark chocolate gift under 500,dark chocolate below Rs 500,8,9276,Belgian Style - 54% Classic Dark Chocolate With Cacao Nib Crunch,ZOROY,325,Chocolates & Biscuits,yes,fits the rule: dark chocolate below Rs 500
+snack for kids without maida,a snack whose text says no maida,1,4788,Ragi Bites - Choco Poco,Soulfull,525,Breakfast Cereals,no,"says no maida, but it is a kids' breakfast cereal, not a snack"
+snack for kids without maida,a snack whose text says no maida,2,14310,"Nutty Cookies - Choco Almond, No Added Maida, 40-50% Nuts, Box of 6 Cookies",Open Secret,99,Biscuits & Cookies,yes,fits the rule: a snack whose text says no maida
+snack for kids without maida,a snack whose text says no maida,3,24233,"Nutty Chips - Lemon Chilli Almond, Baked Supergrain Chips, Protein Packed, Not Fried",Open Secret,40,Snacks & Namkeen,yes,fits the rule: a snack whose text says no maida
+snack for kids without maida,a snack whose text says no maida,4,2745,"Nutty Cookies - Choco Almond, No Added Maida, 40-50% Nuts, Box of 2 Cookies",Open Secret,89.25,Biscuits & Cookies,yes,fits the rule: a snack whose text says no maida
+snack for kids without maida,a snack whose text says no maida,5,21279,"Nutty Chips-Choco Almond Butter,Baked Supergrain Chips,Protein Packed,Not Fried",Open Secret,102,Snacks & Namkeen,yes,fits the rule: a snack whose text says no maida
+snack for kids without maida,a snack whose text says no maida,6,8040,Multi Grain Chocolate Cake Mix - Wheat & Maida Free,Slurrp Farm,299,Ready To Cook & Eat,no,"cake mix to bake, not a ready snack"
+snack for kids without maida,a snack whose text says no maida,7,2858,"Nutty Cookies - White Choco Cashew, No Added Maida, 40-50% Nuts, Box of 2 Cookies",Open Secret,35,Biscuits & Cookies,yes,fits the rule: a snack whose text says no maida
+snack for kids without maida,a snack whose text says no maida,8,18995,Multi Grain Vanilla Cake Mix - Wheat & Maida Free,Slurrp Farm,224.25,Ready To Cook & Eat,no,"cake mix to bake, not a ready snack"
+paneer,"paneer itself, not paneer masala",1,8267,Malai Paneer,Amul,71.28,Dairy,yes,"fits the rule: paneer itself, not paneer masala"
+paneer,"paneer itself, not paneer masala",2,25321,Natural Paneer,iD,76.23,Dairy,yes,"fits the rule: paneer itself, not paneer masala"
+paneer,"paneer itself, not paneer masala",3,23820,Shahi Paneer Masala,Catch,78,Masalas & Spices,no,"paneer masala, not paneer"
+paneer,"paneer itself, not paneer masala",4,11457,Malai Paneer - Organic,Akshayakalpa,104,Dairy,yes,"fits the rule: paneer itself, not paneer masala"
+paneer,"paneer itself, not paneer masala",5,27246,Karahi Paneer Masala,Mdh,50,Masalas & Spices,no,"paneer masala, not paneer"
+paneer,"paneer itself, not paneer masala",6,22173,Ultimate Paneer,mother dairy,85,Dairy,yes,"fits the rule: paneer itself, not paneer masala"
+paneer,"paneer itself, not paneer masala",7,22524,Mutter Paneer Masala,Smith & Jones,35.7,Masalas & Spices,no,"paneer masala, not paneer"
+paneer,"paneer itself, not paneer masala",8,15078,Malai Paneer Cubes,sumeru,81,Dairy,yes,"fits the rule: paneer itself, not paneer masala"
+atta for soft rotis,a roti flour,1,5559,Atta/Godihittu - Chakki Fresh,Pillsbury,379,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+atta for soft rotis,a roti flour,2,10884,Low GI 7 Grain Atta - Diabetic Friendly/Godihittu,Sugar Watchers,495,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+atta for soft rotis,a roti flour,3,8858,Multigrain Atta - Fortified,bb Royal,426,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+atta for soft rotis,a roti flour,4,13716,Low GI 7 Grain Atta - Diabetic Friendly/Godihittu,Sugar Watchers,109,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+atta for soft rotis,a roti flour,5,18758,Atta/Godihittu - Farm Fresh Whole Wheat,Annapurna,237.65,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+atta for soft rotis,a roti flour,6,2660,Chakki-Fresh-Wheat-Atta/Godihittu - Fortified,bb Royal,194,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+atta for soft rotis,a roti flour,7,26442,Chakki Fresh Atta/Godihittu,Fortune,369,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+atta for soft rotis,a roti flour,8,23557,Atta/Godihittu - Whole Wheat,Aashirvaad,406,"Atta, Flours & Sooji",yes,fits the rule: a roti flour
+ghee for making sweets,ghee itself,1,15907,"Sweets - Bombay Halwa, Ghee",Grb,110,Indian Mithai,no,"a sweet made with ghee, not ghee"
+ghee for making sweets,ghee itself,2,11464,Ghee/Tuppa,Grb,312,Edible Oils & Ghee,yes,fits the rule: ghee itself
+ghee for making sweets,ghee itself,3,3136,Ghee Badam Laddoo,Tasties,190,Indian Mithai,no,"a sweet made with ghee, not ghee"
+ghee for making sweets,ghee itself,4,21922,Gond Ghee Laddoo,Tasties,180,Indian Mithai,no,"a sweet made with ghee, not ghee"
+ghee for making sweets,ghee itself,5,18220,A2 Rich Pure Bilona Bhartiya Desi Cow Ghee/Tuppa,Nutriorg,2754.05,Edible Oils & Ghee,yes,fits the rule: ghee itself
+ghee for making sweets,ghee itself,6,20655,A2 Rich Pure Bilona Bhartiya Desi Cow Ghee/Tuppa,Nutriorg,1519.05,Edible Oils & Ghee,yes,fits the rule: ghee itself
+ghee for making sweets,ghee itself,7,17654,Ghee/Tuppa,RKG AGMARK GHEE,141.3,Edible Oils & Ghee,yes,fits the rule: ghee itself
+ghee for making sweets,ghee itself,8,14529,Mysore Pak,Aura,100,Indian Mithai,no,"a sweet (Mysore Pak), not ghee"
+gluten free flour,flour that says gluten free,1,9979,Gluten Free Flour/Atta,Dr. Schar,250,Cooking & Baking Needs,yes,fits the rule: flour that says gluten free
+gluten free flour,flour that says gluten free,2,13937,1 To 1 Baking Flour - Gluten Free,Bobs Red Mill,641.25,Cooking & Baking Needs,yes,fits the rule: flour that says gluten free
+gluten free flour,flour that says gluten free,3,27130,5-in-1 Gluten Free Flour,NUTRIWISH,240,Cooking & Baking Needs,yes,fits the rule: flour that says gluten free
+gluten free flour,flour that says gluten free,4,16748,"Gluten-Free Tapioca Flour, Premium",NUTRIWISH,400,Breakfast Cereals,yes,fits the rule: flour that says gluten free
+gluten free flour,flour that says gluten free,5,12331,"Quinoa - Flour, Gluten-Free",NUTRIWISH,320,Cereals & Breakfast,yes,fits the rule: flour that says gluten free
+gluten free flour,flour that says gluten free,6,201,Gluten-Free Quinoa Flour,Graminway,378,Cooking & Baking Needs,yes,fits the rule: flour that says gluten free
+gluten free flour,flour that says gluten free,7,23409,Organic Quinoa Flour - Gluten Free,Nutty Yogi,360,Cooking & Baking Needs,yes,fits the rule: flour that says gluten free
+gluten free flour,flour that says gluten free,8,26498,Oat Flour - Premium,NUTRIWISH,300,Cereals & Breakfast,yes,text says naturally gluten-free (though it calls the oats quinoa)
+sugar free biscuits,biscuit or cookie that says sugar free,1,26231,NutriChoice Sugar Free Cream Cracker,Britannia,40.5,Biscuits & Cookies,yes,fits the rule: biscuit or cookie that says sugar free
+sugar free biscuits,biscuit or cookie that says sugar free,2,9537,Sugar Free Cream Cracker Biscuits,Bisk Farm,25,Biscuits & Cookies,yes,fits the rule: biscuit or cookie that says sugar free
+sugar free biscuits,biscuit or cookie that says sugar free,3,19712,"Biscuits - Marie, Sugar Free",Bisk Farm,40,Biscuits & Cookies,yes,fits the rule: biscuit or cookie that says sugar free
+sugar free biscuits,biscuit or cookie that says sugar free,4,18569,Sugar Free Shortbread - Roasted Almond,Sugarless Bliss,130,Chocolates & Biscuits,yes,fits the rule: biscuit or cookie that says sugar free
+sugar free biscuits,biscuit or cookie that says sugar free,5,14768,Cookies -Sugar Free & Digestive (Natural Ginger & Cinnamon),Sugarless Bliss,100,Chocolates & Biscuits,yes,fits the rule: biscuit or cookie that says sugar free
+sugar free biscuits,biscuit or cookie that says sugar free,6,871,Sugar Free Butter Cookies,Unibic,34,Biscuits & Cookies,yes,fits the rule: biscuit or cookie that says sugar free
+sugar free biscuits,biscuit or cookie that says sugar free,7,10974,Sugar Free Cream Cracker Biscuit - Masala,Bisk Farm,35,Biscuits & Cookies,yes,fits the rule: biscuit or cookie that says sugar free
+sugar free biscuits,biscuit or cookie that says sugar free,8,65,Sugar Free Petit Beurre - The Taste of France,Bisk Farm,35,Biscuits & Cookies,yes,fits the rule: biscuit or cookie that says sugar free
+eggless cake mix,eggless cake mix,1,24153,Eggless Bake Mix - Chocolava Cake,Nectar Valley,320,Cooking & Baking Needs,yes,fits the rule: eggless cake mix
+eggless cake mix,eggless cake mix,2,3929,Eggless Red Velvet Cake Mix,HappyChef,149,Ready To Cook & Eat,yes,fits the rule: eggless cake mix
+eggless cake mix,eggless cake mix,3,9892,Eggless Vanilla Cake Mix,Nectar Valley,275,Cooking & Baking Needs,yes,fits the rule: eggless cake mix
+eggless cake mix,eggless cake mix,4,21527,Eggless Premium Vanilla Cake Mix,HappyChef,99,Ready To Cook & Eat,yes,fits the rule: eggless cake mix
+eggless cake mix,eggless cake mix,5,20224,FunFoods Eggless Bake Mix 11 Cakes,Dr. Oetker,125,Ready To Cook & Eat,yes,fits the rule: eggless cake mix
+eggless cake mix,eggless cake mix,6,22209,Eggless Chocolate Cake Mix,Nectar Valley,325,Cooking & Baking Needs,yes,fits the rule: eggless cake mix
+eggless cake mix,eggless cake mix,7,2248,Eggless Chocolate Lava Cake Mix,HappyChef,149,Ready To Cook & Eat,yes,fits the rule: eggless cake mix
+eggless cake mix,eggless cake mix,8,17534,Cooker Cake - Chocolate (Eggless),Pillsbury,100,Ready To Cook & Eat,yes,fits the rule: eggless cake mix
+something spicy to eat with tea,"a spicy snack, not a tea",1,21360,Hot Garlic Instant Noodles + Hot & Sour Instant Soup,Ching'S Secret,58.47,Ready To Cook & Eat,no,"instant noodles and soup: a meal, not a tea snack"
+something spicy to eat with tea,"a spicy snack, not a tea",2,11261,Banana Chips Masala,Ela,70,Snacks & Namkeen,yes,spicy banana chips; text says tea time snack
+something spicy to eat with tea,"a spicy snack, not a tea",3,19883,8 Spices Masala Chai Tea,Cambridge Tea Party,49,Drinks & Beverages,no,"a tea, not something to eat"
+something spicy to eat with tea,"a spicy snack, not a tea",4,23539,Chilli Banana Chips,BGR,70,Snacks & Namkeen,yes,chilli banana chips; text says tea time snack
+something spicy to eat with tea,"a spicy snack, not a tea",5,23219,Passionately Black Tea With Passion Fruit - Iced Tea,Karma Kettle,300,Energy & Soft Drinks,no,"an iced tea, not something to eat"
+something spicy to eat with tea,"a spicy snack, not a tea",6,22163,Heat to Eat - Hot & Spicy Schezwan Noodles with Chicken,TATA Q,62.5,Ready To Cook & Eat,no,"a ready meal (noodles with chicken), not a tea snack"
+something spicy to eat with tea,"a spicy snack, not a tea",7,27439,8 Spices Masala Chai Tea,Cambridge Tea Party,490,Drinks & Beverages,no,"a tea, not something to eat"
+something spicy to eat with tea,"a spicy snack, not a tea",8,24630,Masala Papad,Rusingo,140,Ready To Cook & Eat,yes,masala papad; text says tea time snack

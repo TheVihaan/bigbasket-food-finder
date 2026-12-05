@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  19%|#8        | 37/199 [00:00<00:00, 303.74it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1437.18it/s]
+
+## snack for kids without maida
+keyword  Caramel Craving - Less Than 5% Maida | Ragi Bites - Choco Poco | Almonds - American
+meaning  Carrot Crackers | Carrot Crackers | Beetroot Crackers
+hybrid   Ragi Bites - Choco Poco | Nutty Cookies - Choco Almond, No Added Maida, 40-50% Nu | Nutty Chips - Lemon Chilli Almond, Baked Supergrain Chi
+
+## something to drink to cool down in summer
+keyword  Buttermilk - Spiced | Ice Brews Mint Green Tea | Aam Panna Mango Drink
+meaning  Ice Brews Mint Green Tea | Jaljeera Refreshing Summer Drink | Instant Energy Health Drink - Regular
+hybrid   Ice Brews Mint Green Tea | Jaljeera Refreshing Summer Drink | Instant Drink Mix - Orange
+
+## quick dinner when too tired to cook
+keyword  Harissa Stir-Fry Sauce | Good Day Cookies - Chocochip | Caster Sugar
+meaning  Heat to Eat - Saucy Tomato Pasta with Veggies | Instant Meals - Khatta Meetha Pohaa With Millets Cup | Heat to Eat - Spicy Vegetable Biryani
+hybrid   Heat to Eat - Saucy Tomato Pasta with Veggies | Harissa Stir-Fry Sauce | Instant Meals - Khatta Meetha Pohaa With Millets Cup
+
+## ghee for making sweets
+keyword  Ghee/Tuppa | Sweets - Bombay Halwa, Ghee | Ghee/Tuppa
+meaning  Sweets - Bombay Halwa, Ghee | Ghee/Tuppa | Ghee Badam Laddoo
+hybrid   Sweets - Bombay Halwa, Ghee | Ghee/Tuppa | Ghee Badam Laddoo
+
+## something spicy to eat with tea
+keyword  Banana Chips Masala | Chilli Banana Chips | Heat to Eat - Hot & Spicy Schezwan Noodles with Chicken
+meaning  Hot Garlic Instant Noodles + Hot & Sour Instant Soup | 8 Spices Masala Chai Tea | Passionately Black Tea With Passion Fruit - Iced Tea
+hybrid   Hot Garlic Instant Noodles + Hot & Sour Instant Soup | Banana Chips Masala | 8 Spices Masala Chai Tea

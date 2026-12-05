@@ -1,0 +1,43 @@
+﻿question,excel_row,product,brand,price,answer_line,fits,claims_ok
+cooking oil for daily use,26032,Tasty Pro Fitness Conscious Edible Oil,Saffola,194,- Saffola Tasty Pro Fitness Conscious Edible Oil [1],yes: an edible cooking oil,yes
+cooking oil for daily use,27268,Active Pro Weight Watchers Edible Oil,Saffola,189.57,- Saffola Active Pro Weight Watchers Edible Oil [2],yes: an edible cooking oil,yes
+cooking oil for daily use,3948,Lite - Cooking Oil,Sundrop,219,- Sundrop Lite - Cooking Oil [3],yes: an edible cooking oil,yes
+green tea under Rs 300,13515,Green Tea,Organic Tattva,152,- Green Tea [1] - Rs 152,yes: green tea below Rs 300,yes
+green tea under Rs 300,19879,Organics Premium Green Tea Leaves - Loose,18 Herbs,60,- Organics Premium Green Tea Leaves - Loose [2] - Rs 60,yes: green tea below Rs 300,yes
+green tea under Rs 300,6773,Organics Green Tea With Lemon,18 Herbs,280,- Organics Green Tea With Lemon [3] - Rs 280,yes: green tea below Rs 300,yes
+masala for chicken curry,7329,Masala - Chicken,Eastern,70,- Masala - Chicken | Brand: Eastern [1],yes: a masala whose text mentions chicken curry,yes
+masala for chicken curry,1228,Chicken Masala,Everest,38,- Chicken Masala | Brand: Everest [2],yes: a masala whose text mentions chicken curry,yes
+masala for chicken curry,21797,Chicken Masala,Nirapara,46.8,- Chicken Masala | Brand: Nirapara [3],yes: a masala whose text mentions chicken curry,yes
+healthy breakfast with oats,17795,Oats,bb Royal,108.3,- bb Royal Oats [1],yes: an oat breakfast item,yes
+healthy breakfast with oats,332,Rolled Oats - Gluten Free + Gluten Free - Steel Cut Oats (each 500 g),True Elements,352,- True Elements Rolled Oats - Gluten Free + Gluten Free - Steel Cut Oats (each 500 g) [2],yes: an oat breakfast item,yes
+healthy breakfast with oats,4355,Rolled Oats 1.2 kg + Whole Instant Oats - Gluten Free 900 g,True Elements,559,- True Elements Rolled Oats 1.2 kg + Whole Instant Oats - Gluten Free 900 g [3],yes: an oat breakfast item,yes
+fruit juice with no added sugar,10260,Beetroot Carrot Juice With No Added Sugar,Real Activ,216,- Beetroot Carrot Juice With No Added Sugar [1],yes: juice whose name or text says no added sugar,yes
+fruit juice with no added sugar,3009,"Juice - Multi Fruit, with No Added Sugar",Real Activ,108,"- Juice - Multi Fruit, with No Added Sugar [2]",yes: juice whose name or text says no added sugar,yes
+fruit juice with no added sugar,17801,Orange Carrot Juice With No Added Sugar,Real Activ,216,- Orange Carrot Juice With No Added Sugar [3],yes: juice whose name or text says no added sugar,yes
+basmati rice,12293,Basmati Rice/Basmati Akki - Regular Choice,India Gate,380,"- Basmati Rice/Basmati Akki - Regular Choice, India Gate [1]",yes: basmati rice,yes
+basmati rice,5265,Natives Basmati Rice/Basmati Akki,Himalayan Natives,153,"- Natives Basmati Rice/Basmati Akki, Himalayan Natives [2]",yes: basmati rice,yes
+basmati rice,18712,Basmati Rice/Basmati Akki - White Sella,bb Royal,94,"- Basmati Rice/Basmati Akki - White Sella, bb Royal [3]",yes: basmati rice,yes
+dark chocolate gift under 500,9357,"Dlite The Dark Collection - Assorted Chocolate, Gift Pack",Sugar free,364.65,"- Dlite The Dark Collection - Assorted Chocolate, Gift Pack [1]","yes: dark chocolate below Rs 500, sold as a gift pack or in the gifts aisle",yes
+dark chocolate gift under 500,9153,Dark Choco Mousse Centre Filled Bar,Fabelle,332.5,- Dark Choco Mousse Centre Filled Bar [2],"yes: dark chocolate below Rs 500, sold as a gift pack or in the gifts aisle",yes
+dark chocolate gift under 500,5807,Sweet Dark 50% Dark Chocolate,Didier & Frank ,254.15,- Sweet Dark 50% Dark Chocolate [3],"yes: dark chocolate below Rs 500, sold as a gift pack or in the gifts aisle",yes
+snack for kids without maida,4788,Ragi Bites - Choco Poco,Soulfull,525,"- Soulfull Ragi Bites - Choco Poco [1], Product text says: ""does not have any maida""","partly: a kids' breakfast cereal (sub-category Kids Cereal), not sold as a snack",yes
+snack for kids without maida,14310,"Nutty Cookies - Choco Almond, No Added Maida, 40-50% Nuts, Box of 6 Cookies",Open Secret,99,"- Open Secret Nutty Cookies - Choco Almond, No Added Maida, 40-50% Nuts, Box of 6 Cookies [2], Product text says: ""No Added Maida""",yes: a snack whose text says no maida,yes
+snack for kids without maida,2745,"Nutty Cookies - Choco Almond, No Added Maida, 40-50% Nuts, Box of 2 Cookies",Open Secret,89.25,"- Open Secret Nutty Cookies - Choco Almond, No Added Maida, 40-50% Nuts, Box of 2 Cookies [4], Product text says: ""No Added Maida""",yes: a snack whose text says no maida,yes
+paneer,8267,Malai Paneer,Amul,71.28,- Malai Paneer | Brand: Amul [1],yes: paneer itself,yes
+paneer,25321,Natural Paneer,iD,76.23,- Natural Paneer | Brand: iD [2],yes: paneer itself,yes
+paneer,11457,Malai Paneer - Organic,Akshayakalpa,104,- Malai Paneer - Organic | Brand: Akshayakalpa [4],yes: paneer itself,yes
+atta for soft rotis,5559,Atta/Godihittu - Chakki Fresh,Pillsbury,379,- Pillsbury Atta/Godihittu - Chakki Fresh [1],yes: whole wheat atta for rotis,yes
+atta for soft rotis,8858,Multigrain Atta - Fortified,bb Royal,426,- bb Royal Multigrain Atta - Fortified [3],yes: whole wheat atta for rotis,yes
+atta for soft rotis,18758,Atta/Godihittu - Farm Fresh Whole Wheat,Annapurna,237.65,- Annapurna Atta/Godihittu - Farm Fresh Whole Wheat [5],yes: whole wheat atta for rotis,yes
+ghee for making sweets,11464,Ghee/Tuppa,Grb,312,- Grb Ghee/Tuppa [2],yes: ghee itself; its text says it is used to make sweets,yes
+gluten free flour,9979,Gluten Free Flour/Atta,Dr. Schar,250,"- Dr. Schar Gluten Free Flour/Atta, Rs 250 [1]. Product text says: ""Gluten Free""",yes: flour that says gluten free,yes
+gluten free flour,13937,1 To 1  Baking Flour - Gluten Free,Bobs Red Mill,641.25,"- Bobs Red Mill 1 To 1 Baking Flour - Gluten Free, Rs 641.25 [2]. Product text says: ""Gluten Free""",yes: flour that says gluten free,yes
+gluten free flour,27130,5-in-1 Gluten Free Flour,NUTRIWISH,240,"- NUTRIWISH 5-in-1 Gluten Free Flour, Rs 240 [3]. Product text says: ""Gluten Free""",yes: flour that says gluten free,yes
+sugar free biscuits,26231,NutriChoice Sugar Free Cream Cracker,Britannia,40.5,- NutriChoice Sugar Free Cream Cracker [1],yes: a biscuit that says sugar free,yes
+sugar free biscuits,9537,Sugar Free Cream Cracker Biscuits,Bisk Farm,25,- Sugar Free Cream Cracker Biscuits [2],yes: a biscuit that says sugar free,yes
+sugar free biscuits,19712,"Biscuits - Marie,  Sugar Free",Bisk Farm,40,"- Biscuits - Marie, Sugar Free [3]",yes: a biscuit that says sugar free,yes
+eggless cake mix,24153,Eggless Bake Mix - Chocolava Cake,Nectar Valley,320,- Eggless Bake Mix - Chocolava Cake [1],yes: an eggless cake mix,yes
+eggless cake mix,3929,Eggless Red Velvet Cake Mix,HappyChef,149,- Eggless Red Velvet Cake Mix [2],yes: an eggless cake mix,yes
+eggless cake mix,9892,Eggless Vanilla Cake Mix,Nectar Valley,275,- Eggless Vanilla Cake Mix [3],yes: an eggless cake mix,yes
+something spicy to eat with tea,11261,Banana Chips Masala,Ela,70,- Banana Chips Masala [2],yes: a spicy snack whose text says tea-time snack,yes
+something spicy to eat with tea,23539,Chilli Banana Chips,BGR,70,- Chilli Banana Chips [4],yes: a spicy snack whose text says tea-time snack,yes
