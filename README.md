@@ -16,5 +16,5 @@ Put `LLM_API_KEY=<your Google AI Studio key>` in a `.env` file next to `app.py`.
 
 ## Deploy on Streamlit Community Cloud
 1. share.streamlit.io > Create app > from this GitHub repo, branch `main`, main file `app.py`.
-2. Advanced settings: Python 3.12. Secrets: `LLM_API_KEY = "<your key>"`.
+2. Advanced settings: any Python from 3.11 to 3.14 works. Secrets: `LLM_API_KEY = "<your key>"`.
 3. Deploy. The search index (`chroma_db/`) is included, so only the embedding model downloads on first start.
