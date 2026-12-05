@@ -27,7 +27,7 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap');
 :root { --leaf:#1F6B3A; --leaf-dark:#123F22; --turmeric:#F2B705; --chili:#B3311A; --page:#F3F6F1; --ink:#1E2420; --muted:#5B6660; }
-html, body, [class*="st-"], .stMarkdown, .stChatInput textarea { font-family:'Atkinson Hyperlegible', system-ui, sans-serif; }
+html, body, .stApp, .stMarkdown p, .stMarkdown li, .stChatInput textarea, .stButton button, .tag { font-family:'Atkinson Hyperlegible', system-ui, sans-serif; }
 .stApp { background:var(--page); }
 .block-container { padding-top:2.2rem; max-width:760px; }
 h1.bb-title { font-family:'Bricolage Grotesque', sans-serif; font-weight:800; font-size:2.6rem; line-height:1.02;
@@ -140,5 +140,5 @@ if query is not None:
             reply = rag.answer(query, retriever)
         show(reply)
     st.session_state.messages.append({"role": "assistant", "reply": reply})
-    if picked:
-        st.rerun()  # hide the starter buttons once the chat has begun
+    if len(st.session_state.messages) == 2:
+        st.rerun()  # first question: redraw so the starter buttons disappear
