@@ -1,6 +1,7 @@
 """Chat screen for the BigBasket food and grocery finder. Run: streamlit run app.py"""
 import html
 import os
+import re
 
 import streamlit as st
 
@@ -48,8 +49,12 @@ p.bb-sub { color:var(--muted); font-size:1rem; max-width:60ch; margin:0 0 1.2rem
   clip-path:polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%); }
 .tag .price::before { content:""; position:absolute; left:9px; top:50%; width:6px; height:6px; margin-top:-3px;
   border-radius:50%; background:#fff; }
-.tag pre { white-space:pre-wrap; font-family:inherit; font-size:.88rem; color:var(--ink); background:#F8FAF7;
-  margin:0; padding:.7rem .9rem; border-top:1px dashed #D9E2D6; }
+.tag .body { font-size:.9rem; color:var(--ink); background:#F8FAF7; padding:.7rem .9rem; border-top:1px dashed #D9E2D6; line-height:1.5; }
+.tag .body .facts { color:var(--muted); font-size:.82rem; margin:0 0 .4rem 0; }
+.tag .body p { margin:0 0 .5rem 0; }
+.tag .body .proof { background:#FFF8DD; border-left:4px solid var(--turmeric); padding:.35rem .6rem; border-radius:4px; }
+.tag .used { display:inline-block; background:#E4ECE1; color:var(--leaf-dark); font-size:.72rem; font-weight:700;
+  padding:.05rem .45rem; border-radius:999px; margin-left:.4rem; vertical-align:middle; }
 .refuse { border-left:5px solid var(--turmeric); background:#FFF8DD; padding:.7rem .9rem; border-radius:6px; color:var(--ink); }
 .fail { border-left:5px solid var(--chili); background:#FBE9E5; padding:.7rem .9rem; border-radius:6px; color:var(--ink); }
 .meta { color:var(--muted); font-size:.82rem; margin-top:.3rem; }
@@ -65,27 +70,45 @@ def load():
     return rag.build_retriever()
 
 
-def tag(n, chunk):
+def tag(n, chunk, used=False):
     p = chunk["product"]
+    lines = chunk["text"].split("\n")[1:]  # line 0 is the product header, shown below as facts
+    proof = [line for line in lines if line.startswith("Product text says:")]
+    text = " ".join(line for line in lines if not line.startswith("Product text says:"))
+    facts = " | ".join(x for x in (f'{p["category"]} > {p["sub_category"]}', p.get("type") or "",
+                                    f'Rating {p["rating"]}' if p.get("rating") else "Not rated") if x)
+    body = (f'<div class="facts">{html.escape(facts)}</div><p>{html.escape(text)}</p>'
+            + "".join(f'<div class="proof">{html.escape(line)}</div>' for line in proof))
+    badge = '<span class="used">used in answer</span>' if used else ""
     return (f'<div class="tag"><details><summary>'
             f'<span class="num">{n}</span>'
-            f'<span class="what"><b>{html.escape(p["product"])}</b>'
+            f'<span class="what"><b>{html.escape(p["product"])}</b>{badge}'
             f'<small>{html.escape(p["brand"])}, Excel row {p["row"]}. Click to read the listing.</small></span>'
             f'<span class="price">Rs {p["price"]:g}</span>'
-            f'</summary><pre>{html.escape(chunk["text"])}</pre></details></div>')
+            f'</summary><div class="body">{body}</div></details></div>')
+
+
+def tidy(text):
+    """Puts each recommended product on its own list line, whatever shape the model used."""
+    text = re.sub(r"\s+(?=[-*•]\s+\*\*)", "\n", text.strip())  # "- **Name**" items run together on one line
+    lines = [re.sub(r"^[*•]\s", "- ", line.strip()) for line in text.split("\n") if line.strip()]
+    return "\n".join(lines)
 
 
 def show(reply):
     """Draws one bot reply: answer, refusal or error, then its sources."""
     if reply["status"] == "answered":
-        st.markdown(reply["text"].replace("\n", "  \n"))  # keep each product on its own line
+        st.markdown(tidy(reply["text"]))
     elif reply["status"] == "error":
         st.markdown(f'<div class="fail">{html.escape(reply["text"])} The matching products are still listed below.</div>',
                     unsafe_allow_html=True)
     else:  # declined or empty
         st.markdown(f'<div class="refuse">{html.escape(reply["text"])}</div>', unsafe_allow_html=True)
     if reply["sources"]:
-        st.markdown("".join(tag(n, c) for n, c in enumerate(reply["sources"], start=1)), unsafe_allow_html=True)
+        cited = {int(x) for x in re.findall(r"\[(\d+)\]", reply["text"])} if reply["status"] == "answered" else set()
+        st.markdown('<div class="meta">Sources: the best matches from the catalogue. Click one to read its listing.</div>'
+                    + "".join(tag(n, c, n in cited) for n, c in enumerate(reply["sources"], start=1)),
+                    unsafe_allow_html=True)
     if "similarity" in reply:
         st.markdown(f'<div class="meta">Best match similarity {reply["similarity"]:.2f}. '
                     f'The bot declines below {rag.MIN_SIMILARITY}.</div>', unsafe_allow_html=True)
